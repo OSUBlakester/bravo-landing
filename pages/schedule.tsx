@@ -159,7 +159,7 @@ export default function Schedule() {
                   <GraduationCap className="h-6 w-6 text-orange-600" />
                   <h3 className="mt-3 font-semibold text-gray-900">Work through a course</h3>
                   <p className="mt-2 text-sm leading-relaxed text-gray-600">
-                    Bravo University covers setup, the two interfaces, boards and buttons, and more.
+                    Bravo University covers setup, the two interfaces, pages and buttons, and more.
                   </p>
                   <a href="/bravo-university" className="mt-3 inline-block text-sm font-medium text-orange-700 underline underline-offset-4 hover:text-orange-800">
                     Browse courses
