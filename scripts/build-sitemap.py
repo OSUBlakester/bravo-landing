@@ -22,6 +22,9 @@ STATIC = [
     ("/terms", "0.4", "yearly"),
     ("/eula", "0.4", "yearly"),
     ("/notices", "0.4", "yearly"),
+    # the Privacy Policy and Terms promise these archives by URL
+    ("/privacy/archive", "0.2", "yearly"),
+    ("/terms/archive", "0.2", "yearly"),
 ]
 
 

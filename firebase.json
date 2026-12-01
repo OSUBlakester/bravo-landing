@@ -70,6 +70,22 @@
       {
         "source": "/schedule/",
         "destination": "/schedule.html"
+      },
+      {
+        "source": "/privacy/archive",
+        "destination": "/privacy/archive.html"
+      },
+      {
+        "source": "/privacy/archive/",
+        "destination": "/privacy/archive.html"
+      },
+      {
+        "source": "/terms/archive",
+        "destination": "/terms/archive.html"
+      },
+      {
+        "source": "/terms/archive/",
+        "destination": "/terms/archive.html"
       }
     ],
     "redirects": [
@@ -161,6 +177,26 @@
       {
         "source": "/bravo-university/:course/index.html",
         "destination": "/bravo-university/:course/",
+        "type": 301
+      },
+      {
+        "source": "/privacy/archive.html",
+        "destination": "/privacy/archive",
+        "type": 301
+      },
+      {
+        "source": "/privacy/archive/",
+        "destination": "/privacy/archive",
+        "type": 301
+      },
+      {
+        "source": "/terms/archive.html",
+        "destination": "/terms/archive",
+        "type": 301
+      },
+      {
+        "source": "/terms/archive/",
+        "destination": "/terms/archive",
         "type": 301
       }
     ]
